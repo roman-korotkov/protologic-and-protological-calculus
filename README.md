@@ -46,7 +46,7 @@ pdflatex article_ru.tex
 If you reference this work, please cite it via Zenodo or use the following BibTeX entry:
 
 ```bibtex
-@misc{korotkov2026continuumanother,
+@misc{korotkov2026protologic,
   author       = {Korotkov, Roman},
   title        = {Protologic and protological calculus},
   year         = {2026},
