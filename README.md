@@ -1,6 +1,6 @@
-# Uncountability of continuum, aftermath
+# Protologic and protological calculus
 
-[![DOI](https://zenodo.org/badge/XXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXX)
+[![DOI](https://zenodo.org/badge/1477548620.svg)](https://doi.org/10.5281/zenodo.24676911)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 ## Preface
@@ -52,8 +52,8 @@ If you reference this work, please cite it via Zenodo or use the following BibTe
   year         = {2026},
   publisher    = {Zenodo},
   version      = {v0.3.0},
-  doi          = {10.5281/zenodo.XXXXXX},
-  url          = {https://doi.org/10.5281/zenodo.XXXXXX}
+  doi          = {10.5281/zenodo.24676911},
+  url          = {https://doi.org/10.5281/zenodo.24676911}
 }
 ```
 

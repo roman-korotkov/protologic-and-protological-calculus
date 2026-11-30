@@ -23,8 +23,8 @@ keywords:
 license: CC-BY-4.0
 version: "0.3.0"
 date-released: "2026-11-30"
-doi: 10.5281/zenodo.XXXXXX
-repository-code: "https://github.com/roman-korotkov/Protologic-and-protological-calculus"
+doi: 10.5281/zenodo.24676911
+repository-code: "https://github.com/roman-korotkov/protologic-and-protological-calculus"
 languages:
   - ru
 preferred-citation:
@@ -37,7 +37,7 @@ preferred-citation:
   version: "0.3.0"
   date-released: "2026-11-30"
   year: 2026
-  doi: 10.5281/zenodo.XXXXXX
+  doi: 10.5281/zenodo.24676911
   languages:
     - ru
   notes: "Preprint"
